@@ -14,8 +14,8 @@ clinic/
 │
 ├── app.js
 ├── bootstrap.php
-├── C2D_4th_Ver.sql
-├── C2E_4th_Ver.sql
+├── C2D.sql
+├── C2E.sql
 ├── C2F_sequences.sql
 ├── C2G_sequences_students.sql
 ├── config.php
@@ -294,8 +294,8 @@ Run the following scripts one at a time:
 
 | Order | SQL Script | Purpose |
 |---|---|---|
-| 1 | `C2D_4th_Ver.sql` | Creates the database tables |
-| 2 | `C2E_4th_Ver.sql` | Inserts the initial/sample records |
+| 1 | `C2D.sql` | Creates the database tables |
+| 2 | `C2E.sql` | Inserts the initial/sample records |
 | 3 | `C2F_sequences.sql` | Creates the required sequences |
 | 4 | `C2G_sequences_students.sql` | Creates the student-related sequences |
 
